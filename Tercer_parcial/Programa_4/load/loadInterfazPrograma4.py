@@ -24,7 +24,7 @@ class Interfaz4(QtWidgets.QDialog): #HEREDAS DE UN MAIN WINDOW
         """c2 = Programa4(self)
         c2.caso2()"""
         prog4 = Programa4(self)
-        prog4.caso1()  
+        prog4.caso2()  
         prog4.ejecutar()
        
     def salir(self):

@@ -307,7 +307,7 @@ class Programa4():
         self.dialog.showB1.setText(str(self.B1))
         self.dialog.showRxy.setText(str(self.rxy))
         self.dialog.showR2.setText(str(self.r2))
-        self.dialog.showYk.setText(str(self.yk))
+        self.dialog.showYK.setText(str(self.yk))
         self.dialog.showTailArea.setText(str(self.tailArea))
         self.dialog.showRango.setText(str(self.rang))
         self.dialog.showUPI.setText(str(self.upi))
